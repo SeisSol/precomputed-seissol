@@ -16,22 +16,22 @@
     "note": "re-recorded after merging master (canonical vertex order), with the rupture and dynamic stress times interpolated; loh1-ic with its initial condition in units of 10 km"
   },
   "aniso-bimaterial/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "abbb09f581b3c7376946cf6ac8856fe4404aaf95",
     "configs": [
       "anisotropic-o6-f64"
     ],
-    "date": "2026-11-04",
+    "date": "2026-11-08",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with the flux of an anisotropic fault face taken in the frame of the face (SeisSol davschneller/test-dr, e72f21ed0)"
   },
   "aniso-oblique/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "abbb09f581b3c7376946cf6ac8856fe4404aaf95",
     "configs": [
       "anisotropic-o6-f64"
     ],
-    "date": "2026-11-04",
+    "date": "2026-11-08",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with the flux of an anisotropic fault face taken in the frame of the face (SeisSol davschneller/test-dr, e72f21ed0)"
   },
   "loh1-fused/double": {
     "commit": "3fc8c627bc41e05b500a23d51d6d2b7f40d8f8f8",
@@ -85,13 +85,13 @@
     "note": "re-recorded with the rate-and-state solver of davschneller/more-newton, which resolves the state and the pressurization inside the slip-rate inversion"
   },
   "tpv105/double": {
-    "commit": "4abd64d25f632c51823565c596cb3548f948bb62",
+    "commit": "abbb09f581b3c7376946cf6ac8856fe4404aaf95",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-05",
+    "date": "2026-11-08",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with the rate-and-state solver of davschneller/more-newton, which resolves the state and the pressurization inside the slip-rate inversion"
+    "note": "re-recorded with the pressurization of a step counted once in the solve of rate and state (SeisSol davschneller/test-dr, abbb09f58)"
   },
   "tpv13-fused-plasticity/double": {
     "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
