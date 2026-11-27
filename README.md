@@ -1,5 +1,14 @@
 This repository contains parameter files and reference solutions in order to run and evaluate SeisSol in an automated CI.
 
+## SeisSol 2.0
+
+On the branch for the release of SeisSol 2.0, the references of all cases but LOH1-IC are recorded
+anew, on November 27, 2026, with the release branch of SeisSol 2.0 (`f8d3408fd`, the CPU code of
+which is that of `9c1ce2382`): in the CPU CI image `seissol/gha-cpu` with gcc 13, one rank of four
+threads, `SEISSOL_COMMTHREAD=0`, `SEISSOL_MINI_NUM_ELEMENTS=100`. The dates and commits below are
+those of the earlier references. LOH1-IC keeps its references: the easi of the CI image (1.4.0)
+cannot evaluate its time-dependent initial condition.
+
 ## TPV101
 Reference computed on July 15 2022, with commit `153338af`.
 

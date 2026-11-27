@@ -14,6 +14,12 @@
     <Attribute Name="partition" Center="Cell">
      <DataItem  NumberType="Int" Precision="4" Format="HDF" Dimensions="4368">tpv-fault_cell.h5:/mesh0/partition</DataItem>
     </Attribute>
+    <Attribute Name="fault-tag" Center="Cell">
+     <DataItem  NumberType="Int" Precision="4" Format="HDF" Dimensions="4368">tpv-fault_cell.h5:/mesh0/fault-tag</DataItem>
+    </Attribute>
+    <Attribute Name="global-id" Center="Cell">
+     <DataItem  NumberType="Int" Precision="4" Format="HDF" Dimensions="4368">tpv-fault_cell.h5:/mesh0/global-id</DataItem>
+    </Attribute>
     <Attribute Name="SRs" Center="Cell">
      <DataItem ItemType="HyperSlab" Dimensions="4368">
       <DataItem NumberType="UInt" Precision="4" Format="XML" Dimensions="3 2">0 0 1 1 1 4368</DataItem>
@@ -134,6 +140,12 @@
     <Attribute Name="partition" Center="Cell">
      <DataItem  NumberType="Int" Precision="4" Format="HDF" Dimensions="4368">tpv-fault_cell.h5:/mesh0/partition</DataItem>
     </Attribute>
+    <Attribute Name="fault-tag" Center="Cell">
+     <DataItem  NumberType="Int" Precision="4" Format="HDF" Dimensions="4368">tpv-fault_cell.h5:/mesh0/fault-tag</DataItem>
+    </Attribute>
+    <Attribute Name="global-id" Center="Cell">
+     <DataItem  NumberType="Int" Precision="4" Format="HDF" Dimensions="4368">tpv-fault_cell.h5:/mesh0/global-id</DataItem>
+    </Attribute>
     <Attribute Name="SRs" Center="Cell">
      <DataItem ItemType="HyperSlab" Dimensions="4368">
       <DataItem NumberType="UInt" Precision="4" Format="XML" Dimensions="3 2">1 0 1 1 1 4368</DataItem>
@@ -253,6 +265,12 @@
     <Time Value="2"/>
     <Attribute Name="partition" Center="Cell">
      <DataItem  NumberType="Int" Precision="4" Format="HDF" Dimensions="4368">tpv-fault_cell.h5:/mesh0/partition</DataItem>
+    </Attribute>
+    <Attribute Name="fault-tag" Center="Cell">
+     <DataItem  NumberType="Int" Precision="4" Format="HDF" Dimensions="4368">tpv-fault_cell.h5:/mesh0/fault-tag</DataItem>
+    </Attribute>
+    <Attribute Name="global-id" Center="Cell">
+     <DataItem  NumberType="Int" Precision="4" Format="HDF" Dimensions="4368">tpv-fault_cell.h5:/mesh0/global-id</DataItem>
     </Attribute>
     <Attribute Name="SRs" Center="Cell">
      <DataItem ItemType="HyperSlab" Dimensions="4368">
