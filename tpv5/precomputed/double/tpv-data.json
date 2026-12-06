@@ -39,9 +39,9 @@
     "quantities": {
       "ASl": {
         "aniso-double": 1e-12,
-        "aniso-single": 1.1e-08,
+        "aniso-single": 1.7e-08,
         "default": 1e-12,
-        "single": 1e-08
+        "single": 1.6e-08
       },
       "DS": {
         "aniso-double": 1e-12,
@@ -87,9 +87,9 @@
       },
       "SRs": {
         "aniso-double": 1e-12,
-        "aniso-single": 2.5e-07,
+        "aniso-single": 2.1e-07,
         "default": 1e-12,
-        "single": 2.2e-07
+        "single": 1.8e-07
       },
       "Sld": {
         "aniso-double": 1e-12,
@@ -99,9 +99,9 @@
       },
       "Sls": {
         "aniso-double": 1e-12,
-        "aniso-single": 1.1e-08,
+        "aniso-single": 1.8e-08,
         "default": 1e-12,
-        "single": 1e-08
+        "single": 1.6e-08
       },
       "StV": {
         "aniso-double": 1e-12,
@@ -135,9 +135,9 @@
       },
       "Vr": {
         "aniso-double": 1e-12,
-        "aniso-single": 4.7e-08,
+        "aniso-single": 5e-08,
         "default": 1e-12,
-        "single": 5.8e-08
+        "single": 6.1e-08
       },
       "u_n": {
         "aniso-double": 1e-12,
@@ -239,9 +239,9 @@
     "enabled": true,
     "epsilon": {
       "aniso-double": 1e-06,
-      "aniso-single": 0.00026,
+      "aniso-single": 0.0001,
       "default": 1e-06,
-      "single": 0.00029
+      "single": 0.0001
     },
     "quantities": {
       "faultreceiver:ASl": {
@@ -336,9 +336,9 @@
       },
       "faultreceiver:Vr": {
         "aniso-double": 1e-06,
-        "aniso-single": 0.00026,
+        "aniso-single": 0.0001,
         "default": 1e-06,
-        "single": 0.00029
+        "single": 0.0001
       },
       "faultreceiver:u_n": {
         "aniso-double": 1e-06,

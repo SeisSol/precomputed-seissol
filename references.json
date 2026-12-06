@@ -16,22 +16,22 @@
     "note": "re-recorded after merging master (canonical vertex order), with the rupture and dynamic stress times interpolated; loh1-ic with its initial condition in units of 10 km"
   },
   "aniso-bimaterial/double": {
-    "commit": "abbb09f581b3c7376946cf6ac8856fe4404aaf95",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "anisotropic-o6-f64"
     ],
-    "date": "2026-11-08",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with the flux of an anisotropic fault face taken in the frame of the face (SeisSol davschneller/test-dr, e72f21ed0)"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341) and whose potency and seismic moment integrate the slip over all points in time of a step (ef7aa1030)"
   },
   "aniso-oblique/double": {
-    "commit": "abbb09f581b3c7376946cf6ac8856fe4404aaf95",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "anisotropic-o6-f64"
     ],
-    "date": "2026-11-08",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with the flux of an anisotropic fault face taken in the frame of the face (SeisSol davschneller/test-dr, e72f21ed0)"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341) and whose potency and seismic moment integrate the slip over all points in time of a step (ef7aa1030)"
   },
   "loh1-fused/double": {
     "commit": "3fc8c627bc41e05b500a23d51d6d2b7f40d8f8f8",
@@ -58,174 +58,174 @@
     "note": "a planar wave on a fully periodic mesh, with local time stepping"
   },
   "tpv101-slip/double": {
-    "commit": "4abd64d25f632c51823565c596cb3548f948bb62",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-05",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with the rate-and-state solver of davschneller/more-newton, which resolves the state and the pressurization inside the slip-rate inversion"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
   },
   "tpv101/double": {
-    "commit": "4abd64d25f632c51823565c596cb3548f948bb62",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-05",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with the rate-and-state solver of davschneller/more-newton, which resolves the state and the pressurization inside the slip-rate inversion"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
   },
   "tpv104/double": {
-    "commit": "4abd64d25f632c51823565c596cb3548f948bb62",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-05",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with the rate-and-state solver of davschneller/more-newton, which resolves the state and the pressurization inside the slip-rate inversion"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
   },
   "tpv105/double": {
-    "commit": "abbb09f581b3c7376946cf6ac8856fe4404aaf95",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-08",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with the pressurization of a step counted once in the solve of rate and state (SeisSol davschneller/test-dr, abbb09f58)"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
   },
   "tpv13-fused-plasticity/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o3-f64-s8"
     ],
-    "date": "2026-11-04",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341), whose potency and seismic moment integrate the slip over all points in time of a step (ef7aa1030), and whose plastic strain is the stress that the relaxation releases (f2325f8ca)"
   },
   "tpv13-fused/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o3-f64-s8"
     ],
-    "date": "2026-11-04",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341), whose potency and seismic moment integrate the slip over all points in time of a step (ef7aa1030), and whose plastic strain is the stress that the relaxation releases (f2325f8ca)"
   },
   "tpv13/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-04",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341) and whose plastic strain is the stress that the relaxation releases (f2325f8ca)"
   },
   "tpv16/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-04",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
   },
   "tpv33/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-04",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
   },
   "tpv5-4nuc/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-04",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341) and whose potency and seismic moment integrate the slip over all points in time of a step (ef7aa1030)"
   },
   "tpv5-nuc/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-04",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
   },
   "tpv5-poro/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "poroelastic-o6-f64"
     ],
-    "date": "2026-11-04",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
   },
   "tpv5-visco/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "viscoelastic-m3-o6-f64"
     ],
-    "date": "2026-11-04",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
   },
   "tpv5-wiggle/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-04",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
   },
   "tpv5/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-04",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
   },
   "tpv6/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-04",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
   },
   "tpvgaussian/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-04",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
   },
   "tpvyoffe/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-04",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
   },
   "ttpv1/double": {
-    "commit": "05e3297791543418c8e7a06875be08c99ae23f6d",
+    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-11-04",
+    "date": "2026-12-05",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with Dunavant's rules on the fault faces, the default of SeisSol since d826813c1"
+    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341) and whose potency and seismic moment integrate the slip over all points in time of a step (ef7aa1030)"
   }
 }

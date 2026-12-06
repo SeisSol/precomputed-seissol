@@ -1,10 +1,10 @@
 {
   "schema": "seissol-run-summary/1",
-  "runId": "3edf1e8c-bdd2-4ca3-b6b7-95c8880b2ff7",
+  "runId": "322a9c81-8328-4d28-8f65-d78840c59ceb",
   "status": "completed",
   "stage": "finished",
-  "started": "2026-11-04T10:06:22Z",
-  "updated": "2026-11-04T10:09:17Z",
+  "started": "2026-12-06T00:29:56Z",
+  "updated": "2026-12-06T00:37:47Z",
   "build": {
     "version": "(unknown)",
     "commit": "(unknown)",
@@ -19,6 +19,8 @@
     "buildType": "Release",
     "configurations": [
       "elastic-o6-f64",
+      "elastic-o5-f64",
+      "elastic-o4-f64",
       "acoustic-o6-f64",
       "anisotropic-o6-f64",
       "poroelastic-o6-f64",
@@ -26,6 +28,8 @@
       "viscoacoustic-m3-o6-f64",
       "elastic-o3-f64-s8",
       "elastic-o6-f32",
+      "elastic-o5-f32",
+      "elastic-o4-f32",
       "acoustic-o6-f32",
       "anisotropic-o6-f32",
       "poroelastic-o6-f32",
@@ -71,121 +75,128 @@
   },
   "invocation": {
     "executable": "/build/install/bin/seissol",
-    "parameterFile": "/build/pcs/tpvyoffe/parameters.par",
-    "workingDirectory": "/build/pcs/tpvyoffe",
+    "parameterFile": "/build/pcs-rec/tpvyoffe/parameters.par",
+    "workingDirectory": "/build/pcs-rec/tpvyoffe",
     "overrides": {},
     "checkpoint": null
   },
   "configurations": [
     "elastic-o6-f64"
   ],
+  "energy": {
+    "enabled": true,
+    "parts": {},
+    "run": {
+      "wallTime": 471.235278812
+    }
+  },
   "time": {
     "init": {
       "meshRead": {
-        "min": 3.3496787500000003,
-        "max": 3.3496787500000003,
-        "mean": 3.3496787500000003,
-        "median": 3.3496787500000003,
+        "min": 5.483114192,
+        "max": 5.483114192,
+        "mean": 5.483114192,
+        "median": 5.483114192,
         "std": 0,
-        "sum": 3.3496787500000003
+        "sum": 5.483114192
       },
       "mesh": {
-        "min": 3.352234669,
-        "max": 3.352234669,
-        "mean": 3.352234669,
-        "median": 3.352234669,
+        "min": 5.4881774960000005,
+        "max": 5.4881774960000005,
+        "mean": 5.4881774960000005,
+        "median": 5.4881774960000005,
         "std": 0,
-        "sum": 3.352234669
+        "sum": 5.4881774960000005
       },
       "layout": {
-        "min": 0.06707093900000001,
-        "max": 0.06707093900000001,
-        "mean": 0.06707093900000001,
-        "median": 0.06707093900000001,
+        "min": 0.23897231500000002,
+        "max": 0.23897231500000002,
+        "mean": 0.23897231500000002,
+        "median": 0.23897231500000002,
         "std": 0,
-        "sum": 0.06707093900000001
+        "sum": 0.23897231500000002
       },
       "model": {
-        "min": 3.0517034680000004,
-        "max": 3.0517034680000004,
-        "mean": 3.0517034680000004,
-        "median": 3.0517034680000004,
+        "min": 5.033999535,
+        "max": 5.033999535,
+        "mean": 5.033999535,
+        "median": 5.033999535,
         "std": 0,
-        "sum": 3.0517034680000004
+        "sum": 5.033999535
       },
       "sideConditions": {
-        "min": 0.000927872,
-        "max": 0.000927872,
-        "mean": 0.000927872,
-        "median": 0.000927872,
+        "min": 0.004839073,
+        "max": 0.004839073,
+        "mean": 0.004839073,
+        "median": 0.004839073,
         "std": 0,
-        "sum": 0.000927872
+        "sum": 0.004839073
       },
       "io": {
-        "min": 0.069510309,
-        "max": 0.069510309,
-        "mean": 0.069510309,
-        "median": 0.069510309,
+        "min": 0.36945244400000005,
+        "max": 0.36945244400000005,
+        "mean": 0.36945244400000005,
+        "median": 0.36945244400000005,
         "std": 0,
-        "sum": 0.069510309
+        "sum": 0.36945244400000005
       },
       "total": {
-        "min": 6.545849573000001,
-        "max": 6.545849573000001,
-        "mean": 6.545849573000001,
-        "median": 6.545849573000001,
+        "min": 11.141559791,
+        "max": 11.141559791,
+        "mean": 11.141559791,
+        "median": 11.141559791,
         "std": 0,
-        "sum": 6.545849573000001
+        "sum": 11.141559791
       }
     },
     "simulation": {
       "initialIo": {
-        "min": 0.12941613700000001,
-        "max": 0.12941613700000001,
-        "mean": 0.12941613700000001,
-        "median": 0.12941613700000001,
+        "min": 0.25873548300000004,
+        "max": 0.25873548300000004,
+        "mean": 0.25873548300000004,
+        "median": 0.25873548300000004,
         "std": 0,
-        "sum": 0.12941613700000001
+        "sum": 0.25873548300000004
       },
       "elapsed": {
-        "min": 168.847328629,
-        "max": 168.847328629,
-        "mean": 168.847328629,
-        "median": 168.847328629,
+        "min": 460.091051138,
+        "max": 460.091051138,
+        "mean": 460.091051138,
+        "median": 460.091051138,
         "std": 0,
-        "sum": 168.847328629
+        "sum": 460.091051138
       },
       "total": {
-        "min": 168.84892793600002,
-        "max": 168.84892793600002,
-        "mean": 168.84892793600002,
-        "median": 168.84892793600002,
+        "min": 460.09253877400005,
+        "max": 460.09253877400005,
+        "mean": 460.09253877400005,
+        "median": 460.09253877400005,
         "std": 0,
-        "sum": 168.84892793600002
+        "sum": 460.09253877400005
       },
       "compute": {
-        "min": 168.22851429300002,
-        "max": 168.22851429300002,
-        "mean": 168.22851429300002,
-        "median": 168.22851429300002,
+        "min": 459.092293981,
+        "max": 459.092293981,
+        "mean": 459.092293981,
+        "median": 459.092293981,
         "std": 0,
-        "sum": 168.22851429300002
+        "sum": 459.092293981
       },
       "io": {
-        "min": 0.6193902600000001,
-        "max": 0.6193902600000001,
-        "mean": 0.6193902600000001,
-        "median": 0.6193902600000001,
+        "min": 0.9976674990000001,
+        "max": 0.9976674990000001,
+        "mean": 0.9976674990000001,
+        "median": 0.9976674990000001,
         "std": 0,
-        "sum": 0.6193902600000001
+        "sum": 0.9976674990000001
       },
       "outsideKernels": {
-        "min": 0.3230083140005604,
-        "max": 0.3230083140005604,
-        "mean": 0.3230083140005604,
-        "median": 0.3230083140005604,
+        "min": 0.8736261480009944,
+        "max": 0.8736261480009944,
+        "mean": 0.8736261480009944,
+        "median": 0.8736261480009944,
         "std": 0,
-        "sum": 0.3230083140005604
+        "sum": 0.8736261480009944
       }
     }
   },
@@ -331,25 +342,30 @@
       }
     ]
   },
+  "simulations": {
+    "count": 1,
+    "fused": 1,
+    "copies": 1
+  },
   "memory": {
     "afterInit": {
       "hostPeak": {
-        "min": 2333143040,
-        "max": 2333143040,
-        "mean": 2333143040,
-        "median": 2333143040,
+        "min": 2333147136,
+        "max": 2333147136,
+        "mean": 2333147136,
+        "median": 2333147136,
         "std": 0,
-        "sum": 2333143040
+        "sum": 2333147136
       }
     },
     "atEnd": {
       "hostPeak": {
-        "min": 2333143040,
-        "max": 2333143040,
-        "mean": 2333143040,
-        "median": 2333143040,
+        "min": 2333147136,
+        "max": 2333147136,
+        "mean": 2333147136,
+        "median": 2333147136,
         "std": 0,
-        "sum": 2333143040
+        "sum": 2333147136
       }
     }
   },
@@ -366,106 +382,118 @@
   },
   "kernels": {
     "total": {
-      "min": 167.90550597899946,
-      "max": 167.90550597899946,
-      "mean": 167.90550597899946,
-      "median": 167.90550597899946,
+      "min": 458.218667832999,
+      "max": 458.218667832999,
+      "mean": 458.218667832999,
+      "median": 458.218667832999,
       "std": 0,
-      "sum": 167.90550597899946
+      "sum": 458.218667832999
     },
     "loadImbalance": 0,
     "regions": {
       "Synced": {
         "includedInTotal": false,
         "time": {
-          "min": 66.71490305999998,
-          "max": 66.71490305999998,
-          "mean": 66.71490305999998,
-          "median": 66.71490305999998,
+          "min": 133.69728007300003,
+          "max": 133.69728007300003,
+          "mean": 133.69728007300003,
+          "median": 133.69728007300003,
           "std": 0,
-          "sum": 66.71490305999998
+          "sum": 133.69728007300003
         },
-        "iterations": 48,
-        "samples": 48
+        "iterations": 57,
+        "samples": 57
       },
       "Corrected": {
         "includedInTotal": false,
         "time": {
-          "min": 1006.7173592799986,
-          "max": 1006.7173592799986,
-          "mean": 1006.7173592799986,
-          "median": 1006.7173592799986,
+          "min": 3385.3436428979576,
+          "max": 3385.3436428979576,
+          "mean": 3385.3436428979576,
+          "median": 3385.3436428979576,
           "std": 0,
-          "sum": 1006.7173592799986
+          "sum": 3385.3436428979576
         },
-        "iterations": 47420,
-        "samples": 47420
+        "iterations": 52632,
+        "samples": 52632
       },
       "Predicted": {
         "includedInTotal": false,
         "time": {
-          "min": 1678.1690964969848,
-          "max": 1678.1690964969848,
-          "mean": 1678.1690964969848,
-          "median": 1678.1690964969848,
+          "min": 5325.560960576034,
+          "max": 5325.560960576034,
+          "mean": 5325.560960576034,
+          "median": 5325.560960576034,
           "std": 0,
-          "sum": 1678.1690964969848
+          "sum": 5325.560960576034
         },
-        "iterations": 47388,
-        "samples": 47388
+        "iterations": 52594,
+        "samples": 52594
       },
       "computeLocalIntegration": {
         "includedInTotal": true,
         "time": {
-          "min": 99.15688726299993,
-          "max": 99.15688726299993,
-          "mean": 99.15688726299993,
-          "median": 99.15688726299993,
+          "min": 251.7497210069989,
+          "max": 251.7497210069989,
+          "mean": 251.7497210069989,
+          "median": 251.7497210069989,
           "std": 0,
-          "sum": 99.15688726299993
+          "sum": 251.7497210069989
         },
         "iterations": 76250638,
         "samples": 23694,
         "regression": {
-          "constant": 5.497972005493889e-05,
-          "perElement": 1.2833230034877639e-06,
-          "standardError": 7.99690481112753e-10
+          "constant": 0.00016075698277948834,
+          "perElement": 3.25165469509936e-06,
+          "standardError": 1.1904186172151722e-08
+        },
+        "throughput": {
+          "hardwareFlopPerSecond": 77853643206.94962,
+          "kernelBytesPerSecond": 17277364975.634182
         }
       },
       "computeNeighboringIntegration": {
         "includedInTotal": true,
         "time": {
-          "min": 57.24462512199951,
-          "max": 57.24462512199951,
-          "mean": 57.24462512199951,
-          "median": 57.24462512199951,
+          "min": 169.657092036,
+          "max": 169.657092036,
+          "mean": 169.657092036,
+          "median": 169.657092036,
           "std": 0,
-          "sum": 57.24462512199951
+          "sum": 169.657092036
         },
         "iterations": 76250638,
         "samples": 23694,
         "regression": {
-          "constant": 0.00012729118457208166,
-          "perElement": 7.11188643362546e-07,
-          "standardError": 6.066083620466855e-10
+          "constant": 0.0006107797080735223,
+          "perElement": 2.0351997268915438e-06,
+          "standardError": 7.890298067114506e-09
+        },
+        "throughput": {
+          "hardwareFlopPerSecond": 50827204025.4599,
+          "kernelBytesPerSecond": 15223216381.782404
         }
       },
       "computeDynamicRupture": {
         "includedInTotal": true,
         "time": {
-          "min": 11.50399359400002,
-          "max": 11.50399359400002,
-          "mean": 11.50399359400002,
-          "median": 11.50399359400002,
+          "min": 36.81185479000011,
+          "max": 36.81185479000011,
+          "mean": 36.81185479000011,
+          "median": 36.81185479000011,
           "std": 0,
-          "sum": 11.50399359400002
+          "sum": 36.81185479000011
         },
         "iterations": 2437152,
         "samples": 5206,
         "regression": {
-          "constant": 2.661192839419785e-05,
-          "perElement": 4.663415287507647e-06,
+          "constant": 0.00010976892449582975,
+          "perElement": 1.4869978470392827e-05,
           "standardError": null
+        },
+        "throughput": {
+          "hardwareFlopPerSecond": 32805153978.17031,
+          "kernelBytesPerSecond": 16302474078.079405
         }
       },
       "computePointSources": {
@@ -486,15 +514,26 @@
           "standardError": null
         }
       }
+    },
+    "activity": {
+      "threadLoops": {
+        "min": 0.7213467894982543,
+        "max": 0.7213467894982543,
+        "mean": 0.7213467894982543,
+        "median": 0.7213467894982543,
+        "std": 0,
+        "sum": 0.7213467894982543
+      }
     }
   },
   "performance": {
+    "hardwareFlopOf": "host-kernels",
     "hardwareFlop": 29430744880680,
     "nonzeroFlop": 20293159328694,
     "kernelBytes": 7532543980336,
-    "hardwareFlopPerSecond": 174302231233.80054,
-    "nonzeroFlopPerSecond": 120185301599.22517,
-    "kernelBytesPerSecond": 44611144840.61819,
+    "hardwareFlopPerSecond": 63967011851.79736,
+    "nonzeroFlopPerSecond": 44106690760.01276,
+    "kernelBytesPerSecond": 16371802073.573782,
     "categories": {
       "DR": {
         "hardwareFlop": 1398184353792,
@@ -512,6 +551,29 @@
         "kernelBytes": 6896973733168
       }
     },
-    "cellUpdatesPerSecond": 451590.89211926656
+    "cellUpdatesPerSecond": 165728.91662878005
+  },
+  "stages": {
+    "init": {
+      "wallTime": 0.00018638
+    },
+    "init.mesh": {
+      "wallTime": 5.489437043
+    },
+    "init.layout": {
+      "wallTime": 0.23958884400000002
+    },
+    "init.model": {
+      "wallTime": 5.035611814
+    },
+    "init.sideConditions": {
+      "wallTime": 0.005871122000000284
+    },
+    "init.io": {
+      "wallTime": 0.3710870150000005
+    },
+    "simulation": {
+      "wallTime": 460.093496594
+    }
   }
 }

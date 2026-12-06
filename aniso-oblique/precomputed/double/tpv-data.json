@@ -65,7 +65,7 @@
       },
       "SRs": {
         "default": 1e-12,
-        "single": 1.3e-07
+        "single": 3.6e-07
       },
       "Sld": {
         "default": 1e-12,
@@ -101,7 +101,7 @@
       },
       "Vr": {
         "default": 1e-12,
-        "single": 1.5e-07
+        "single": 2.1e-07
       },
       "u_n": {
         "default": 1e-12,

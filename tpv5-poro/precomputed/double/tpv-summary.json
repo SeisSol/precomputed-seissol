@@ -1,10 +1,10 @@
 {
   "schema": "seissol-run-summary/1",
-  "runId": "b4f1c6a0-e397-4849-ac80-36e78c21dbee",
+  "runId": "e56c30df-8a0d-41bd-99e0-17f756bc4d67",
   "status": "completed",
   "stage": "finished",
-  "started": "2026-11-04T09:59:50Z",
-  "updated": "2026-11-04T10:00:40Z",
+  "started": "2026-12-06T00:19:10Z",
+  "updated": "2026-12-06T00:20:23Z",
   "build": {
     "version": "(unknown)",
     "commit": "(unknown)",
@@ -19,6 +19,8 @@
     "buildType": "Release",
     "configurations": [
       "elastic-o6-f64",
+      "elastic-o5-f64",
+      "elastic-o4-f64",
       "acoustic-o6-f64",
       "anisotropic-o6-f64",
       "poroelastic-o6-f64",
@@ -26,6 +28,8 @@
       "viscoacoustic-m3-o6-f64",
       "elastic-o3-f64-s8",
       "elastic-o6-f32",
+      "elastic-o5-f32",
+      "elastic-o4-f32",
       "acoustic-o6-f32",
       "anisotropic-o6-f32",
       "poroelastic-o6-f32",
@@ -71,121 +75,128 @@
   },
   "invocation": {
     "executable": "/build/install/bin/seissol",
-    "parameterFile": "/build/pcs/tpv5-poro/parameters.par",
-    "workingDirectory": "/build/pcs/tpv5-poro",
+    "parameterFile": "/build/pcs-rec/tpv5-poro/parameters.par",
+    "workingDirectory": "/build/pcs-rec/tpv5-poro",
     "overrides": {},
     "checkpoint": null
   },
   "configurations": [
     "poroelastic-o6-f64"
   ],
+  "energy": {
+    "enabled": true,
+    "parts": {},
+    "run": {
+      "wallTime": 72.313477228
+    }
+  },
   "time": {
     "init": {
       "meshRead": {
-        "min": 0.45919665000000004,
-        "max": 0.45919665000000004,
-        "mean": 0.45919665000000004,
-        "median": 0.45919665000000004,
+        "min": 0.46636714500000004,
+        "max": 0.46636714500000004,
+        "mean": 0.46636714500000004,
+        "median": 0.46636714500000004,
         "std": 0,
-        "sum": 0.45919665000000004
+        "sum": 0.46636714500000004
       },
       "mesh": {
-        "min": 0.46192390800000005,
-        "max": 0.46192390800000005,
-        "mean": 0.46192390800000005,
-        "median": 0.46192390800000005,
+        "min": 0.46842415200000004,
+        "max": 0.46842415200000004,
+        "mean": 0.46842415200000004,
+        "median": 0.46842415200000004,
         "std": 0,
-        "sum": 0.46192390800000005
+        "sum": 0.46842415200000004
       },
       "layout": {
-        "min": 0.049341959000000005,
-        "max": 0.049341959000000005,
-        "mean": 0.049341959000000005,
-        "median": 0.049341959000000005,
+        "min": 0.101880461,
+        "max": 0.101880461,
+        "mean": 0.101880461,
+        "median": 0.101880461,
         "std": 0,
-        "sum": 0.049341959000000005
+        "sum": 0.101880461
       },
       "model": {
-        "min": 1.8087006900000002,
-        "max": 1.8087006900000002,
-        "mean": 1.8087006900000002,
-        "median": 1.8087006900000002,
+        "min": 3.8835505350000004,
+        "max": 3.8835505350000004,
+        "mean": 3.8835505350000004,
+        "median": 3.8835505350000004,
         "std": 0,
-        "sum": 1.8087006900000002
+        "sum": 3.8835505350000004
       },
       "sideConditions": {
-        "min": 0.062592379,
-        "max": 0.062592379,
-        "mean": 0.062592379,
-        "median": 0.062592379,
+        "min": 0.076036305,
+        "max": 0.076036305,
+        "mean": 0.076036305,
+        "median": 0.076036305,
         "std": 0,
-        "sum": 0.062592379
+        "sum": 0.076036305
       },
       "io": {
-        "min": 0.032893477000000004,
-        "max": 0.032893477000000004,
-        "mean": 0.032893477000000004,
-        "median": 0.032893477000000004,
+        "min": 0.038504271,
+        "max": 0.038504271,
+        "mean": 0.038504271,
+        "median": 0.038504271,
         "std": 0,
-        "sum": 0.032893477000000004
+        "sum": 0.038504271
       },
       "total": {
-        "min": 2.4167874900000004,
-        "max": 2.4167874900000004,
-        "mean": 2.4167874900000004,
-        "median": 2.4167874900000004,
+        "min": 4.570147206000001,
+        "max": 4.570147206000001,
+        "mean": 4.570147206000001,
+        "median": 4.570147206000001,
         "std": 0,
-        "sum": 2.4167874900000004
+        "sum": 4.570147206000001
       }
     },
     "simulation": {
       "initialIo": {
-        "min": 0.073558541,
-        "max": 0.073558541,
-        "mean": 0.073558541,
-        "median": 0.073558541,
+        "min": 0.08537562900000001,
+        "max": 0.08537562900000001,
+        "mean": 0.08537562900000001,
+        "median": 0.08537562900000001,
         "std": 0,
-        "sum": 0.073558541
+        "sum": 0.08537562900000001
       },
       "elapsed": {
-        "min": 47.508984872000006,
-        "max": 47.508984872000006,
-        "mean": 47.508984872000006,
-        "median": 47.508984872000006,
+        "min": 67.72376546000001,
+        "max": 67.72376546000001,
+        "mean": 67.72376546000001,
+        "median": 67.72376546000001,
         "std": 0,
-        "sum": 47.508984872000006
+        "sum": 67.72376546000001
       },
       "total": {
-        "min": 47.519780455,
-        "max": 47.519780455,
-        "mean": 47.519780455,
-        "median": 47.519780455,
+        "min": 67.742010664,
+        "max": 67.742010664,
+        "mean": 67.742010664,
+        "median": 67.742010664,
         "std": 0,
-        "sum": 47.519780455
+        "sum": 67.742010664
       },
       "compute": {
-        "min": 47.214131570000006,
-        "max": 47.214131570000006,
-        "mean": 47.214131570000006,
-        "median": 47.214131570000006,
+        "min": 67.408962312,
+        "max": 67.408962312,
+        "mean": 67.408962312,
+        "median": 67.408962312,
         "std": 0,
-        "sum": 47.214131570000006
+        "sum": 67.408962312
       },
       "io": {
-        "min": 0.305021117,
-        "max": 0.305021117,
-        "mean": 0.305021117,
-        "median": 0.305021117,
+        "min": 0.331368053,
+        "max": 0.331368053,
+        "mean": 0.331368053,
+        "median": 0.331368053,
         "std": 0,
-        "sum": 0.305021117
+        "sum": 0.331368053
       },
       "outsideKernels": {
-        "min": 0.15059137099993336,
-        "max": 0.15059137099993336,
-        "mean": 0.15059137099993336,
-        "median": 0.15059137099993336,
+        "min": 0.1807307100000628,
+        "max": 0.1807307100000628,
+        "mean": 0.1807307100000628,
+        "median": 0.1807307100000628,
         "std": 0,
-        "sum": 0.15059137099993336
+        "sum": 0.1807307100000628
       }
     }
   },
@@ -232,7 +243,7 @@
     }
   },
   "lts": {
-    "minimumTimestep": 0.0023690113210529983,
+    "minimumTimestep": 0.002369011321052998,
     "rates": [
       2,
       2,
@@ -240,16 +251,16 @@
       2,
       2
     ],
-    "minimumCellTimestep": 0.0023690113210529983,
+    "minimumCellTimestep": 0.002369011321052998,
     "wiggleFactor": 1,
     "theoreticalSpeedup": {
-      "elementwise": 4.116593000471146,
+      "elementwise": 4.116593000471147,
       "clustered": 2.903202311755998
     },
     "clusters": [
       {
         "id": 0,
-        "timestep": 0.0023690113210529983,
+        "timestep": 0.002369011321052998,
         "updateFactor": 1,
         "cells": 1001,
         "dynamicRuptureFaces": 200,
@@ -259,7 +270,7 @@
       },
       {
         "id": 1,
-        "timestep": 0.0047380226421059966,
+        "timestep": 0.004738022642105996,
         "updateFactor": 2,
         "cells": 7591,
         "dynamicRuptureFaces": 892,
@@ -269,7 +280,7 @@
       },
       {
         "id": 2,
-        "timestep": 0.009476045284211993,
+        "timestep": 0.009476045284211991,
         "updateFactor": 4,
         "cells": 5192,
         "dynamicRuptureFaces": 0,
@@ -279,7 +290,7 @@
       },
       {
         "id": 3,
-        "timestep": 0.018952090568423986,
+        "timestep": 0.018952090568423983,
         "updateFactor": 8,
         "cells": 3046,
         "dynamicRuptureFaces": 0,
@@ -289,7 +300,7 @@
       },
       {
         "id": 4,
-        "timestep": 0.03790418113684797,
+        "timestep": 0.037904181136847966,
         "updateFactor": 16,
         "cells": 1880,
         "dynamicRuptureFaces": 0,
@@ -299,7 +310,7 @@
       },
       {
         "id": 5,
-        "timestep": 0.07580836227369595,
+        "timestep": 0.07580836227369593,
         "updateFactor": 32,
         "cells": 473,
         "dynamicRuptureFaces": 0,
@@ -309,25 +320,30 @@
       }
     ]
   },
+  "simulations": {
+    "count": 1,
+    "fused": 1,
+    "copies": 1
+  },
   "memory": {
     "afterInit": {
       "hostPeak": {
-        "min": 1005113344,
-        "max": 1005113344,
-        "mean": 1005113344,
-        "median": 1005113344,
+        "min": 1002975232,
+        "max": 1002975232,
+        "mean": 1002975232,
+        "median": 1002975232,
         "std": 0,
-        "sum": 1005113344
+        "sum": 1002975232
       }
     },
     "atEnd": {
       "hostPeak": {
-        "min": 1017720832,
-        "max": 1017720832,
-        "mean": 1017720832,
-        "median": 1017720832,
+        "min": 1016741888,
+        "max": 1016741888,
+        "mean": 1016741888,
+        "median": 1016741888,
         "std": 0,
-        "sum": 1017720832
+        "sum": 1016741888
       }
     }
   },
@@ -344,106 +360,118 @@
   },
   "kernels": {
     "total": {
-      "min": 47.06354019900007,
-      "max": 47.06354019900007,
-      "mean": 47.06354019900007,
-      "median": 47.06354019900007,
+      "min": 67.22823160199994,
+      "max": 67.22823160199994,
+      "mean": 67.22823160199994,
+      "median": 67.22823160199994,
       "std": 0,
-      "sum": 47.06354019900007
+      "sum": 67.22823160199994
     },
     "loadImbalance": 0,
     "regions": {
       "Synced": {
         "includedInTotal": false,
         "time": {
-          "min": 31.381458037999995,
-          "max": 31.381458037999995,
-          "mean": 31.381458037999995,
-          "median": 31.381458037999995,
+          "min": 61.672667708000006,
+          "max": 61.672667708000006,
+          "mean": 61.672667708000006,
+          "median": 61.672667708000006,
           "std": 0,
-          "sum": 31.381458037999995
+          "sum": 61.672667708000006
         },
-        "iterations": 36,
-        "samples": 36
+        "iterations": 42,
+        "samples": 42
       },
       "Corrected": {
         "includedInTotal": false,
         "time": {
-          "min": 186.47656170199963,
-          "max": 186.47656170199963,
-          "mean": 186.47656170199963,
-          "median": 186.47656170199963,
+          "min": 397.0223203880004,
+          "max": 397.0223203880004,
+          "mean": 397.0223203880004,
+          "median": 397.0223203880004,
           "std": 0,
-          "sum": 186.47656170199963
+          "sum": 397.0223203880004
         },
-        "iterations": 3364,
-        "samples": 3364
+        "iterations": 4638,
+        "samples": 4638
       },
       "Predicted": {
         "includedInTotal": false,
         "time": {
-          "min": 375.2479472739987,
-          "max": 375.2479472739987,
-          "mean": 375.2479472739987,
-          "median": 375.2479472739987,
+          "min": 545.7002988659991,
+          "max": 545.7002988659991,
+          "mean": 545.7002988659991,
+          "median": 545.7002988659991,
           "std": 0,
-          "sum": 375.2479472739987
+          "sum": 545.7002988659991
         },
-        "iterations": 3340,
-        "samples": 3340
+        "iterations": 4610,
+        "samples": 4610
       },
       "computeLocalIntegration": {
         "includedInTotal": true,
         "time": {
-          "min": 36.998626592000065,
-          "max": 36.998626592000065,
-          "mean": 36.998626592000065,
-          "median": 36.998626592000065,
+          "min": 49.97452924499995,
+          "max": 49.97452924499995,
+          "mean": 49.97452924499995,
+          "median": 49.97452924499995,
           "std": 0,
-          "sum": 36.998626592000065
+          "sum": 49.97452924499995
         },
         "iterations": 5603774,
         "samples": 1670,
         "regression": {
-          "constant": 0.00021664375456356566,
-          "perElement": 6.537885275508774e-06,
+          "constant": 0.000264244688997277,
+          "perElement": 8.83926450538057e-06,
           "standardError": null
+        },
+        "throughput": {
+          "hardwareFlopPerSecond": 95765265141.95891,
+          "kernelBytesPerSecond": 12857143719.15342
         }
       },
       "computeNeighboringIntegration": {
         "includedInTotal": true,
         "time": {
-          "min": 6.7797850520000065,
-          "max": 6.7797850520000065,
-          "mean": 6.7797850520000065,
-          "median": 6.7797850520000065,
+          "min": 11.56104890199999,
+          "max": 11.56104890199999,
+          "mean": 11.56104890199999,
+          "median": 11.56104890199999,
           "std": 0,
-          "sum": 6.7797850520000065
+          "sum": 11.56104890199999
         },
         "iterations": 5603774,
         "samples": 1670,
         "regression": {
-          "constant": 0.0008994827659070139,
-          "perElement": 9.418025839256354e-07,
-          "standardError": 9.785811489292018e-09
+          "constant": 0.0026188918139320567,
+          "perElement": 1.28261767386291e-06,
+          "standardError": 2.845191878890532e-08
+        },
+        "throughput": {
+          "hardwareFlopPerSecond": 86227591117.92578,
+          "kernelBytesPerSecond": 24722833987.022972
         }
       },
       "computeDynamicRupture": {
         "includedInTotal": true,
         "time": {
-          "min": 3.285128555000001,
-          "max": 3.285128555000001,
-          "mean": 3.285128555000001,
-          "median": 3.285128555000001,
+          "min": 5.692653455,
+          "max": 5.692653455,
+          "mean": 5.692653455,
+          "median": 5.692653455,
           "std": 0,
-          "sum": 3.285128555000001
+          "sum": 5.692653455
         },
         "iterations": 547408,
         "samples": 1270,
         "regression": {
-          "constant": 4.0650634374641236e-05,
-          "perElement": 5.906932761932978e-06,
+          "constant": -0.0001963607147305734,
+          "perElement": 1.085484969658432e-05,
           "standardError": null
+        },
+        "throughput": {
+          "hardwareFlopPerSecond": 75134374458.77338,
+          "kernelBytesPerSecond": 58647091895.39098
         }
       },
       "computePointSources": {
@@ -464,15 +492,26 @@
           "standardError": null
         }
       }
+    },
+    "activity": {
+      "threadLoops": {
+        "min": 0.8511117086513252,
+        "max": 0.8511117086513252,
+        "mean": 0.8511117086513252,
+        "median": 0.8511117086513252,
+        "std": 0,
+        "sum": 0.8511117086513252
+      }
     }
   },
   "performance": {
+    "hardwareFlopOf": "host-kernels",
     "hardwareFlop": 6211890632776,
     "nonzeroFlop": 4473335807946,
     "kernelBytes": 1262465628176,
-    "hardwareFlopPerSecond": 130722208168.83821,
-    "nonzeroFlopPerSecond": 94136289459.12604,
-    "kernelBytesPerSecond": 26567160371.700836,
+    "hardwareFlopPerSecond": 91699236144.42067,
+    "nonzeroFlopPerSecond": 66034883879.27723,
+    "kernelBytesPerSecond": 18636376685.626038,
     "categories": {
       "DR": {
         "hardwareFlop": 493639396608,
@@ -490,6 +529,29 @@
         "kernelBytes": 916652667152
       }
     },
-    "cellUpdatesPerSecond": 117925.08185736735
+    "cellUpdatesPerSecond": 82722.2862898872
+  },
+  "stages": {
+    "init": {
+      "wallTime": 0.00016765499999999998
+    },
+    "init.mesh": {
+      "wallTime": 0.468607707
+    },
+    "init.layout": {
+      "wallTime": 0.10218386099999999
+    },
+    "init.model": {
+      "wallTime": 3.8839255999999995
+    },
+    "init.sideConditions": {
+      "wallTime": 0.07642246000000075
+    },
+    "init.io": {
+      "wallTime": 0.039049426000000054
+    },
+    "simulation": {
+      "wallTime": 67.743120519
+    }
   }
 }

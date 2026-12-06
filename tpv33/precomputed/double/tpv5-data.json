@@ -24,7 +24,7 @@
     "enabled": true,
     "epsilon": {
       "default": 1e-12,
-      "single": 7.4e-08
+      "single": 9.4e-08
     },
     "quantities": {
       "ASl": {
@@ -57,7 +57,7 @@
       },
       "SRs": {
         "default": 1e-12,
-        "single": 1.3e-08
+        "single": 1e-08
       },
       "Sld": {
         "default": 1e-12,
@@ -85,7 +85,7 @@
       },
       "Vr": {
         "default": 1e-12,
-        "single": 7.4e-08
+        "single": 9.4e-08
       },
       "u_n": {
         "default": 1e-12,
@@ -188,7 +188,7 @@
       },
       "faultreceiver:T_s": {
         "default": 1e-06,
-        "single": 0.00011
+        "single": 0.00012
       },
       "faultreceiver:u_n": {
         "default": 1e-06,
@@ -196,7 +196,7 @@
       },
       "receiver:s_xx": {
         "default": 1e-06,
-        "single": 0.00041
+        "single": 0.00036
       },
       "receiver:s_xy": {
         "default": 1e-06,
@@ -204,15 +204,15 @@
       },
       "receiver:s_xz": {
         "default": 1e-06,
-        "single": 0.0001
+        "single": 0.00011
       },
       "receiver:s_yy": {
         "default": 1e-06,
-        "single": 0.00018
+        "single": 0.00014
       },
       "receiver:s_yz": {
         "default": 1e-06,
-        "single": 0.00017
+        "single": 0.00016
       },
       "receiver:s_zz": {
         "default": 1e-06,
@@ -220,15 +220,15 @@
       },
       "receiver:v1": {
         "default": 1e-06,
-        "single": 0.00032
+        "single": 0.00028
       },
       "receiver:v2": {
         "default": 1e-06,
-        "single": 0.00012
+        "single": 0.00015
       },
       "receiver:v3": {
         "default": 1e-06,
-        "single": 0.00013
+        "single": 0.00015
       }
     }
   }
