@@ -9,6 +9,12 @@ threads, `SEISSOL_COMMTHREAD=0`, `SEISSOL_MINI_NUM_ELEMENTS=100`. The dates and 
 those of the earlier references. LOH1-IC keeps its references: the easi of the CI image (1.4.0)
 cannot evaluate its time-dependent initial condition.
 
+TPV5-poro, in both precisions, and TPV105, in single precision, are recorded once more, on December
+23, 2026, with `d0397ae0b` of that branch and otherwise in the same way. Fixes made on the branch
+after the first recording change them: the pore pressure in the fault output and the first sample of
+the fault receivers in porous media, and the frictional heat of thermal pressurization in single
+precision.
+
 ## TPV101
 Reference computed on July 15 2022, with commit `153338af`.
 
