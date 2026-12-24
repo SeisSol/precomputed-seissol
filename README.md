@@ -15,6 +15,10 @@ after the first recording change them: the pore pressure in the fault output and
 the fault receivers in porous media, and the frictional heat of thermal pressurization in single
 precision.
 
+The volume output of LOH1-fused, in both precisions, is recorded once more, on December 24, 2026,
+with `56f486946` of that branch and otherwise in the same way. It holds the first of the eight
+simulations now, where it held a mixture of all of them.
+
 ## TPV101
 Reference computed on July 15 2022, with commit `153338af`.
 
