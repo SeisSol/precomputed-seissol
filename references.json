@@ -166,13 +166,13 @@
     "note": "re-recorded with SeisSol 95deb184e, which counts the pore pressure in the strength of the fault output (e7e848c91) and reads the poroelastic neighbors with larger time steps at the right times before a synchronization point (7abb93f4c)"
   },
   "tpv5-visco/double": {
-    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
+    "commit": "0657b13007666f9846a9f74eb3e6f72b135b770d",
     "configs": [
       "viscoelastic-m3-o6-f64"
     ],
-    "date": "2026-12-05",
+    "date": "2026-12-25",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
+    "note": "re-recorded with SeisSol 0657b1300 (davschneller/trace-cfl, #1720), whose time step takes the wave speed after the fit of the attenuation (9356a1504)"
   },
   "tpv5-wiggle/double": {
     "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
