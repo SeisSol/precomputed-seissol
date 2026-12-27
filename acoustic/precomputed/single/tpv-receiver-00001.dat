@@ -1,5 +1,5 @@
 TITLE = "Temporal Signal for receiver number 00001"
-VARIABLES = "Time","-p","v1","v2","v3"
+VARIABLES = "Time","pprime","v1","v2","v3"
 # x1       -5.000000000000e-01
 # x2       0.000000000000e+00
 # x3       0.000000000000e+00
