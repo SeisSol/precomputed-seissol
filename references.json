@@ -85,13 +85,13 @@
     "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
   },
   "tpv105/double": {
-    "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
+    "commit": "a77e358239ff48346b49f649b7f03a6c91209a2c",
     "configs": [
       "elastic-o6-f64"
     ],
-    "date": "2026-12-05",
+    "date": "2026-12-31",
     "drQuadRule": "dunavant",
-    "note": "re-recorded with SeisSol master 280f56a0c, whose fault output takes the Gauss point nearest to an output point in space (#1692, 4fffd4341)"
+    "note": "re-recorded with SeisSol a77e35823, whose thermal pressurization heats the fault with the slip rate that the friction solve has found (#1721)"
   },
   "tpv13-fused-plasticity/double": {
     "commit": "280f56a0cfda1c5981a08d744d1e26c5a683071d",
